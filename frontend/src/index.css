@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Flying heart animation */
+@keyframes flyHeart {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-150px) scale(1.8);
+    opacity: 0;
+  }
+}
+
+.animate-fly-heart {
+  animation: flyHeart 1.8s ease-out forwards;
+}

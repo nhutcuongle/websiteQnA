@@ -1,0 +1,6 @@
+# env files
+.env
+.env.*
+# uploads & media
+backend/uploads/
+backend/media/
